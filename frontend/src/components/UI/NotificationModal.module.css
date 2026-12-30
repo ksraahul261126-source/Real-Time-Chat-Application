@@ -1,0 +1,209 @@
+.backdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 99999;
+  padding: 20px;
+}
+
+.modalCard {
+  background: var(--bg-primary);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: var(--radius-lg, 24px);
+  padding: 32px;
+  width: 100%;
+  max-width: 420px;
+  box-shadow: var(--neu-raised-lg, 0 20px 25px -5px rgba(0, 0, 0, 0.4), 0 10px 10px -5px rgba(0, 0, 0, 0.3));
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.closeButton {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  background: var(--bg-primary);
+  border: none;
+  color: var(--text-secondary);
+  cursor: pointer;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: var(--neu-raised-sm);
+  transition: all 0.2s ease;
+}
+
+.closeButton:hover,
+.closeButton:focus,
+.closeButton:active {
+  box-shadow: var(--neu-pressed-sm);
+  color: var(--text-primary);
+}
+
+.iconContainerDanger,
+.iconContainerWarning,
+.iconContainerSuccess,
+.iconContainerInfo {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 22px;
+  background: var(--bg-primary);
+  box-shadow: var(--neu-raised-sm);
+  border: none;
+  transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.modalCard:hover .iconContainerDanger,
+.modalCard:hover .iconContainerWarning,
+.modalCard:hover .iconContainerSuccess,
+.modalCard:hover .iconContainerInfo {
+  transform: scale(1.05);
+}
+
+.iconContainerDanger {
+  color: #ef4444;
+  box-shadow: 0 0 20px rgba(239, 68, 68, 0.15), var(--neu-raised-sm);
+}
+
+.iconContainerWarning {
+  color: #f59e0b;
+  box-shadow: 0 0 20px rgba(245, 158, 11, 0.15), var(--neu-raised-sm);
+}
+
+.iconContainerSuccess {
+  color: #10b981;
+  box-shadow: 0 0 20px rgba(16, 185, 129, 0.15), var(--neu-raised-sm);
+}
+
+.iconContainerInfo {
+  color: var(--accent-color);
+  box-shadow: 0 0 20px rgba(0, 255, 136, 0.15), var(--neu-raised-sm);
+}
+
+.title {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 12px;
+  letter-spacing: 0.3px;
+  line-height: 1.3;
+}
+
+.message {
+  font-size: 0.96rem;
+  color: var(--text-secondary);
+  line-height: 1.6;
+  margin-bottom: 28px;
+  max-width: 100%;
+  word-break: break-word;
+}
+
+.actions {
+  display: flex;
+  gap: 16px;
+  width: 100%;
+}
+
+.cancelButton {
+  flex: 1;
+  padding: 13px 20px;
+  border-radius: var(--radius-full, 9999px);
+  background: var(--bg-primary);
+  border: none;
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: var(--neu-raised-sm);
+  transition: all 0.2s ease;
+}
+
+.cancelButton:hover,
+.cancelButton:focus,
+.cancelButton:active {
+  box-shadow: var(--neu-pressed-sm);
+  color: var(--text-primary);
+}
+
+.confirmButtonDanger,
+.confirmButtonWarning,
+.confirmButtonSuccess,
+.confirmButtonInfo {
+  flex: 1;
+  padding: 13px 20px;
+  border-radius: var(--radius-full, 9999px);
+  background: var(--bg-primary);
+  border: none;
+  font-size: 0.95rem;
+  font-weight: 700;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  box-shadow: var(--neu-raised-md);
+  transition: all 0.2s ease;
+}
+
+.confirmButtonDanger {
+  color: #ef4444;
+}
+
+.confirmButtonDanger:hover,
+.confirmButtonDanger:focus,
+.confirmButtonDanger:active {
+  box-shadow: var(--neu-pressed-sm);
+  color: #dc2626;
+}
+
+.confirmButtonWarning {
+  color: #f59e0b;
+}
+
+.confirmButtonWarning:hover,
+.confirmButtonWarning:focus,
+.confirmButtonWarning:active {
+  box-shadow: var(--neu-pressed-sm);
+  color: #d97706;
+}
+
+.confirmButtonSuccess {
+  color: #10b981;
+}
+
+.confirmButtonSuccess:hover,
+.confirmButtonSuccess:focus,
+.confirmButtonSuccess:active {
+  box-shadow: var(--neu-pressed-sm);
+  color: #059669;
+}
+
+.confirmButtonInfo {
+  color: var(--accent-color);
+}
+
+.confirmButtonInfo:hover,
+.confirmButtonInfo:focus,
+.confirmButtonInfo:active {
+  box-shadow: var(--neu-pressed-sm);
+  color: var(--accent-hover, #00e676);
+}

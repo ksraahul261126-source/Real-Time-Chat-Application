@@ -1,0 +1,210 @@
+.playerContainer {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 14px;
+  border-radius: var(--radius-lg);
+  width: 230px;
+  background: var(--bg-primary);
+  box-shadow: var(--neu-raised-sm);
+  border: none;
+  margin: 6px 0;
+  position: relative;
+}
+
+.avatarContainer {
+  position: relative;
+  flex-shrink: 0;
+}
+
+.senderAvatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: none;
+  box-shadow: var(--neu-raised-sm);
+}
+
+.micIconOverlay {
+  position: absolute;
+  bottom: -2px;
+  right: -2px;
+  background-color: var(--accent-color);
+  color: #fff;
+  border-radius: 50%;
+  width: 16px;
+  height: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.controls {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  gap: 6px;
+}
+
+.topRow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.playBtn {
+  background: var(--bg-primary);
+  border: none;
+  color: var(--accent-color);
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  flex-shrink: 0;
+  box-shadow: var(--neu-raised-sm);
+  transition: all 0.2s ease;
+}
+
+.playBtn:hover,
+.playBtn:focus,
+.playBtn:active {
+  box-shadow: var(--neu-pressed-sm);
+  color: var(--accent-hover);
+}
+
+.waveformContainer {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  height: 24px;
+  flex-grow: 1;
+  cursor: pointer;
+  padding: 4px 8px;
+  background: var(--bg-primary);
+  border-radius: var(--radius-sm);
+  box-shadow: var(--neu-pressed-sm);
+  border: none;
+}
+
+.waveformBar {
+  flex: 1;
+  background-color: var(--text-muted);
+  border-radius: 2px;
+  transition: height 0.1s ease, background-color 0.2s ease;
+}
+
+.played {
+  background-color: var(--accent-color);
+}
+
+.time {
+  font-size: 11px;
+  color: var(--text-secondary);
+  font-weight: 600;
+  align-self: flex-end;
+}
+
+.speedBtn {
+  background: var(--bg-primary);
+  border: none;
+  border-radius: var(--radius-sm);
+  padding: 4px 8px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  cursor: pointer;
+  box-shadow: var(--neu-raised-sm);
+  transition: all 0.2s ease;
+}
+
+.speedBtn:hover,
+.speedBtn:focus,
+.speedBtn:active {
+  box-shadow: var(--neu-pressed-sm);
+  color: var(--accent-color);
+}
+
+.menuWrapper {
+  position: relative;
+}
+
+.dotsBtn {
+  background: var(--bg-primary);
+  border: none;
+  color: var(--text-secondary);
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: var(--neu-raised-sm);
+  transition: all 0.2s ease;
+}
+
+.dotsBtn:hover,
+.dotsBtn:focus,
+.dotsBtn:active {
+  box-shadow: var(--neu-pressed-sm);
+  color: var(--text-primary);
+}
+
+.dropdownMenu {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  margin-top: 4px;
+  background: var(--bg-primary);
+  border: none;
+  border-radius: var(--radius-sm);
+  box-shadow: var(--neu-raised-lg);
+  padding: 6px 0;
+  z-index: 50;
+  min-width: 160px;
+  animation: fadeIn 0.15s ease-out;
+}
+
+.menuItem,
+.menuItemDelete {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  padding: 8px 14px;
+  border: none;
+  background: transparent;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-align: left;
+  cursor: pointer;
+  text-decoration: none;
+  color: var(--text-primary);
+  transition: all 0.2s ease;
+}
+
+.menuItem:hover,
+.menuItem:focus,
+.menuItem:active {
+  box-shadow: var(--neu-pressed-sm);
+}
+
+.menuItemDelete {
+  color: #ef4444;
+}
+
+.menuItemDelete:hover,
+.menuItemDelete:focus,
+.menuItemDelete:active {
+  box-shadow: var(--neu-pressed-sm);
+  color: #dc2626;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-4px); }
+  to { opacity: 1; transform: translateY(0); }
+}

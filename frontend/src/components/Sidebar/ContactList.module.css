@@ -1,0 +1,248 @@
+.sidebar {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  background: var(--bg-primary);
+  border: none;
+  box-shadow: var(--neu-raised-lg);
+  position: relative;
+  overflow: hidden;
+}
+
+@media (min-width: 768px) {
+  .sidebar {
+    width: 350px;
+    flex-shrink: 0;
+    border-radius: var(--radius-lg);
+  }
+}
+
+.header {
+  height: var(--header-height);
+  background: var(--bg-primary);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px;
+  border-bottom: none;
+}
+
+.currentUser {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius-full);
+  background-color: var(--bg-primary);
+  box-shadow: var(--neu-raised-sm);
+  border: none;
+}
+
+.userInfo h4 {
+  font-size: 15px;
+  color: var(--text-primary);
+  font-weight: 700;
+}
+
+.userInfo span {
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+
+.headerActions {
+  display: flex;
+  gap: 12px;
+}
+
+.iconButton, .logoutButton {
+  background: var(--bg-primary);
+  border: none;
+  color: var(--text-secondary);
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+  border-radius: var(--radius-full);
+  box-shadow: var(--neu-raised-sm);
+}
+
+.iconButton:hover,
+.iconButton:focus,
+.iconButton:active {
+  color: var(--accent-blue);
+  box-shadow: var(--neu-pressed-sm);
+}
+
+.logoutButton:hover,
+.logoutButton:focus,
+.logoutButton:active {
+  color: #ff4757;
+  box-shadow: var(--neu-pressed-sm);
+}
+
+.searchBar {
+  padding: 16px;
+  background: var(--bg-primary);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.searchInputWrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  background: var(--bg-primary);
+  border: none;
+  border-radius: var(--radius-full);
+  padding: 10px 16px;
+  box-shadow: var(--neu-pressed-sm);
+  transition: all 0.2s ease;
+}
+
+.searchInputWrapper:focus-within {
+  box-shadow: var(--neu-pressed-md);
+}
+
+.searchIcon {
+  color: var(--text-secondary);
+  margin-right: 8px;
+  transition: color 0.2s ease;
+}
+
+.searchInputWrapper:focus-within .searchIcon {
+  color: var(--accent-color);
+}
+
+.searchInputWrapper input {
+  flex: 1;
+  background: none;
+  border: none;
+  color: var(--text-primary);
+  font-size: 14px;
+  outline: none;
+}
+
+.searchInputWrapper input::placeholder {
+  color: var(--text-muted);
+}
+
+.clearSearch {
+  background: none;
+  border: none;
+  color: var(--text-secondary);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: color 0.2s ease;
+}
+
+.clearSearch:hover {
+  color: var(--text-primary);
+}
+
+.contactList {
+  flex: 1;
+  overflow-y: auto;
+  padding-bottom: 16px;
+}
+
+.noContacts {
+  padding: 24px;
+  text-align: center;
+  color: var(--text-secondary);
+  font-size: 14px;
+}
+
+.contactItem {
+  display: flex;
+  align-items: center;
+  padding: 14px 16px;
+  gap: 16px;
+  cursor: pointer;
+  border: none;
+  transition: all 0.2s ease;
+  margin: 8px 12px;
+  border-radius: var(--radius-md);
+  background: var(--bg-primary);
+  box-shadow: var(--neu-raised-sm);
+}
+
+.contactItem:hover,
+.contactItem.active {
+  background: var(--bg-primary);
+  box-shadow: var(--neu-pressed-sm);
+}
+
+.avatarWrapper {
+  position: relative;
+  width: 48px;
+  height: 48px;
+  flex-shrink: 0;
+}
+
+.contactAvatar {
+  width: 100%;
+  height: 100%;
+  border-radius: var(--radius-full);
+  background-color: var(--bg-primary);
+  object-fit: cover;
+  box-shadow: var(--neu-raised-sm);
+  border: none;
+}
+
+.onlineDot {
+  position: absolute;
+  bottom: 2px;
+  right: 2px;
+  width: 12px;
+  height: 12px;
+  background-color: var(--accent-color);
+  border: 2px solid var(--bg-primary);
+  border-radius: var(--radius-full);
+}
+
+.contactInfo {
+  flex: 1;
+  overflow: hidden;
+}
+
+.contactInfo h4 {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 4px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.contactInfo p {
+  font-size: 13px;
+  color: var(--text-secondary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.typingIndicator {
+  font-size: 13px;
+  color: var(--accent-blue) !important;
+  font-weight: 600;
+  font-style: italic;
+  animation: pulseTyping 1.5s infinite;
+}
+
+@keyframes pulseTyping {
+  0% { opacity: 0.5; }
+  50% { opacity: 1; }
+  100% { opacity: 0.5; }
+}

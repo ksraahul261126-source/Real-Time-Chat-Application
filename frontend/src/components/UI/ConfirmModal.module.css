@@ -1,0 +1,157 @@
+.backdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 20px;
+}
+
+.modalCard {
+  background: var(--bg-primary);
+  border: none;
+  border-radius: var(--radius-lg, 24px);
+  padding: 28px 32px;
+  width: 100%;
+  max-width: 420px;
+  box-shadow: var(--neu-raised-lg);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  position: relative;
+}
+
+.closeButton {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  background: var(--bg-primary);
+  border: none;
+  color: var(--text-secondary);
+  cursor: pointer;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: var(--neu-raised-sm);
+  transition: all 0.2s ease;
+}
+
+.closeButton:hover,
+.closeButton:focus,
+.closeButton:active {
+  box-shadow: var(--neu-pressed-sm);
+  color: var(--text-primary);
+}
+
+.iconContainerDanger,
+.iconContainer {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+  background: var(--bg-primary);
+  box-shadow: var(--neu-raised-sm);
+  border: none;
+}
+
+.iconContainerDanger {
+  color: #ef4444;
+}
+
+.iconContainer {
+  color: var(--accent-color);
+}
+
+.title {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 10px;
+  letter-spacing: 0.3px;
+}
+
+.message {
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+  line-height: 1.5;
+  margin-bottom: 28px;
+}
+
+.actions {
+  display: flex;
+  gap: 16px;
+  width: 100%;
+}
+
+.cancelButton {
+  flex: 1;
+  padding: 12px 20px;
+  border-radius: var(--radius-full);
+  background: var(--bg-primary);
+  border: none;
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: var(--neu-raised-sm);
+  transition: all 0.2s ease;
+}
+
+.cancelButton:hover,
+.cancelButton:focus,
+.cancelButton:active {
+  box-shadow: var(--neu-pressed-sm);
+  color: var(--text-primary);
+}
+
+.confirmButtonDanger,
+.confirmButton {
+  flex: 1;
+  padding: 12px 20px;
+  border-radius: var(--radius-full);
+  background: var(--bg-primary);
+  border: none;
+  font-size: 0.95rem;
+  font-weight: 700;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  box-shadow: var(--neu-raised-md);
+  transition: all 0.2s ease;
+}
+
+.confirmButtonDanger {
+  color: #ef4444;
+}
+
+.confirmButtonDanger:hover,
+.confirmButtonDanger:focus,
+.confirmButtonDanger:active {
+  box-shadow: var(--neu-pressed-sm);
+  color: #dc2626;
+}
+
+.confirmButton {
+  color: var(--accent-color);
+}
+
+.confirmButton:hover,
+.confirmButton:focus,
+.confirmButton:active {
+  box-shadow: var(--neu-pressed-sm);
+  color: var(--accent-hover);
+}
